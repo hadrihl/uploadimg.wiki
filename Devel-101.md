@@ -11,3 +11,13 @@ create table `user` (
 );
 ```
 
+### Update dependency on `pom.xml`
+
+```xml
+<dependency>
+        	<groupId>commons-io</groupId>
+         	<artifactId>commons-io</artifactId>
+         	<version>2.6</version>
+      	</dependency>
+```
+
