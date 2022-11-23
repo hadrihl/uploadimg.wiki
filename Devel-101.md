@@ -21,3 +21,18 @@ create table `user` (
       	</dependency>
 ```
 
+### Add `enctype="multipart/form-data"` in your form
+
+This is part of `form` attribute. 
+
+```html
+<form class="form-group" action="/update-store?store_id=${store.id}" method="post" modelAttribute="store" enctype="multipart/form-data">
+      <input type="hidden" name="${_csrf.parameterName}"
+				value="${_csrf.token}" />
+				
+      	<div class="mb-3">
+      		<label class="form-label">Store ID: </label>
+      		<input class="form-control" name="store_id" value="${store.id}" aria-label="Store ID" readonly="true" />
+      	</div>
+      ...
+```
