@@ -36,3 +36,10 @@ This is part of `form` attribute.
       	</div>
       ...
 ```
+
+### set file size limit in `application.properties`
+
+```config
+spring.servlet.multipart.max-file-size = 15MB
+spring.servlet.multipart.max-request-size = 15MB
+```
